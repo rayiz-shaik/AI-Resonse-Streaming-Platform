@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Database file
+backend/data/
+
+# Environment variables
+backend/.env
+
+# Vite build output
+frontend/dist/
